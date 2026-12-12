@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "notice": "Pflegereform 2027 (PNOG): Das Gesetz ist noch nicht beschlossen. Geplant sind u. a. höhere Punktgrenzen für neue Anträge und eine andere Form des Entlastungsbetrags. Bis dahin gelten die bisherigen Regeln. Die App aktualisiert die Werte automatisch.",
+  "periods": [
+    {
+      "from": "2024-01-01",
+      "thresholds": [
+        12.5,
+        27,
+        47.5,
+        70,
+        90
+      ],
+      "pflegegeld": {
+        "1": 0,
+        "2": 332,
+        "3": 573,
+        "4": 765,
+        "5": 947
+      },
+      "sachleistung": {
+        "1": 0,
+        "2": 761,
+        "3": 1432,
+        "4": 1778,
+        "5": 2200
+      },
+      "entlastung": {
+        "monthly": 125,
+        "minGrad": 1,
+        "carryUntil": "06-30"
+      },
+      "jahresbetrag": 0,
+      "hilfsmittel": 40
+    },
+    {
+      "from": "2025-01-01",
+      "thresholds": [
+        12.5,
+        27,
+        47.5,
+        70,
+        90
+      ],
+      "pflegegeld": {
+        "1": 0,
+        "2": 347,
+        "3": 599,
+        "4": 800,
+        "5": 990
+      },
+      "sachleistung": {
+        "1": 0,
+        "2": 796,
+        "3": 1497,
+        "4": 1859,
+        "5": 2299
+      },
+      "entlastung": {
+        "monthly": 131,
+        "minGrad": 1,
+        "carryUntil": "06-30"
+      },
+      "jahresbetrag": 3539,
+      "hilfsmittel": 42
+    }
+  ]
+}
