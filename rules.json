@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
-  "notice": "Pflegereform 2027 (PNOG): Das Gesetz ist noch nicht beschlossen. Geplant sind u. a. höhere Punktgrenzen für neue Anträge und eine andere Form des Entlastungsbetrags. Bis dahin gelten die bisherigen Regeln. Die App aktualisiert die Werte automatisch.",
+  "updated": "2026-12-14",
+  "notice": "Pflegereform 2027 (PNOG): Der Bundestag hat das Gesetz am 11.12.2026 beschlossen. Der Bundesrat muss noch abschließend beraten, danach wird es verkündet. Geplant sind u. a. höhere Punktgrenzen für neue Anträge und eine andere Form des Entlastungsbetrags. Bis dahin gelten die bisherigen Regeln. Die App aktualisiert die Werte automatisch.",
   "periods": [
     {
       "from": "2024-01-01",
