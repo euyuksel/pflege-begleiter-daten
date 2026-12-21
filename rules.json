@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-21",
-  "notice": "Pflegereform 2027 (PNOG): Der Bundesrat hat das Gesetz am 18.12.2026 passieren lassen. Es gilt überwiegend ab 1.1.2027. Für neue Anträge gelten höhere Punktgrenzen. Der Entlastungsbetrag wird für Pflegegrad 2 bis 5 zu 393 € je Vierteljahr. Bei Pflegegrad 1 bleiben 131 € im Monat nur bis Ende Juni 2028, wenn schon 2026 ein Anspruch bestand. Die Verhinderungspflege ist je nach Pflegegrad auf 1.100 bis 3.000 € im Jahr begrenzt. Die Beträge in der App werden mit einem Update angepasst; bis dahin zeigt sie die bisherigen Werte.",
+  "notice": "Pflegereform 2027 (PNOG): Der Bundesrat hat das Gesetz am 18.12.2026 passieren lassen. Ab 1.1.2027 gelten für neue Anträge höhere Punktgrenzen; wer schon einen Pflegegrad hat, behält ihn. Der Entlastungsbetrag beträgt für Pflegegrad 2 bis 5 bis zu 393 € je Vierteljahr; Reste verfallen am Quartalsende. Der Rest aus 2026 ist noch bis 30.06.2027 nutzbar. Bei Pflegegrad 1 gibt es ihn nur noch, wenn der Pflegegrad schon am 31.12.2026 bestand, und bis 30.06.2028. Ab 1.1.2028 steigt das Pflegegeld um 9 €.",
   "periods": [
     {
       "from": "2024-01-01",
@@ -27,7 +27,8 @@
         "5": 2200
       },
       "entlastung": {
-        "monthly": 125,
+        "amount": 125,
+        "interval": "month",
         "minGrad": 1,
         "carryUntil": "06-30"
       },
@@ -58,12 +59,101 @@
         "5": 2299
       },
       "entlastung": {
-        "monthly": 131,
+        "amount": 131,
+        "interval": "month",
         "minGrad": 1,
         "carryUntil": "06-30"
       },
       "jahresbetrag": 3539,
       "hilfsmittel": 42
+    },
+    {
+      "from": "2027-01-01",
+      "thresholds": [
+        15,
+        30,
+        50,
+        70,
+        90
+      ],
+      "pflegegeld": {
+        "1": 0,
+        "2": 347,
+        "3": 599,
+        "4": 800,
+        "5": 990
+      },
+      "sachleistung": {
+        "1": 0,
+        "2": 796,
+        "3": 1497,
+        "4": 1859,
+        "5": 2299
+      },
+      "entlastung": {
+        "amount": 393,
+        "interval": "quarter",
+        "minGrad": 2,
+        "carryUntil": "",
+        "besitzstand": {
+          "grad": 1,
+          "gradBefore": "2027-01-01",
+          "until": "2028-06-30"
+        }
+      },
+      "jahresbetrag": 3539,
+      "hilfsmittel": 42,
+      "verhinderung": {
+        "2": 1100,
+        "3": 1650,
+        "4": 2375,
+        "5": 3000
+      },
+      "hilfsmittelBisAlter": 25
+    },
+    {
+      "from": "2028-01-01",
+      "thresholds": [
+        15,
+        30,
+        50,
+        70,
+        90
+      ],
+      "pflegegeld": {
+        "1": 0,
+        "2": 356,
+        "3": 608,
+        "4": 809,
+        "5": 999
+      },
+      "sachleistung": {
+        "1": 0,
+        "2": 796,
+        "3": 1497,
+        "4": 1859,
+        "5": 2299
+      },
+      "entlastung": {
+        "amount": 393,
+        "interval": "quarter",
+        "minGrad": 2,
+        "carryUntil": "",
+        "besitzstand": {
+          "grad": 1,
+          "gradBefore": "2027-01-01",
+          "until": "2028-06-30"
+        }
+      },
+      "jahresbetrag": 3539,
+      "hilfsmittel": 42,
+      "verhinderung": {
+        "2": 1100,
+        "3": 1650,
+        "4": 2375,
+        "5": 3000
+      },
+      "hilfsmittelBisAlter": 25
     }
   ]
 }
