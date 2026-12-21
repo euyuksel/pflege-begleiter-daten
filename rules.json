@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
-  "notice": "Pflegereform 2027 (PNOG): Der Bundestag hat das Gesetz am 11.12.2026 beschlossen. Der Bundesrat muss noch abschließend beraten, danach wird es verkündet. Geplant sind u. a. höhere Punktgrenzen für neue Anträge und eine andere Form des Entlastungsbetrags. Bis dahin gelten die bisherigen Regeln. Die App aktualisiert die Werte automatisch.",
+  "updated": "2026-12-21",
+  "notice": "Pflegereform 2027 (PNOG): Der Bundesrat hat das Gesetz am 18.12.2026 passieren lassen. Es gilt überwiegend ab 1.1.2027. Für neue Anträge gelten höhere Punktgrenzen. Der Entlastungsbetrag wird für Pflegegrad 2 bis 5 zu 393 € je Vierteljahr. Bei Pflegegrad 1 bleiben 131 € im Monat nur bis Ende Juni 2028, wenn schon 2026 ein Anspruch bestand. Die Verhinderungspflege ist je nach Pflegegrad auf 1.100 bis 3.000 € im Jahr begrenzt. Die Beträge in der App werden mit einem Update angepasst; bis dahin zeigt sie die bisherigen Werte.",
   "periods": [
     {
       "from": "2024-01-01",
